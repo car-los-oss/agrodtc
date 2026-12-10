@@ -1,0 +1,20 @@
+spn: 110
+fmi: 0
+sistema: arrefecimento
+componente: Temperatura do líquido de arrefecimento do motor
+descricao: A temperatura do líquido de arrefecimento passou do limite crítico. Risco de dano ao cabeçote e à junta.
+causas_provaveis:
+  - Nível baixo de líquido de arrefecimento ou vazamento
+  - Colmeia do radiador obstruída por palha ou poeira
+  - Válvula termostática travada fechada
+  - Correia da bomba d'água frouxa ou rompida
+  - Ventilador ou viscoso com defeito
+verificacoes:
+  - Parar o trabalho e deixar o motor em marcha lenta antes de desligar
+  - Conferir nível e procurar vazamentos com o motor frio
+  - Limpar a colmeia do radiador e as telas de proteção
+  - Verificar tensão e estado da correia
+  - Testar a válvula termostática em água quente
+severidade: critica
+fabricantes: [generico]
+fontes: [experiencia-campo]

@@ -1,0 +1,20 @@
+spn: 100
+fmi: 1
+sistema: lubrificacao
+componente: Pressão do óleo do motor
+descricao: A pressão do óleo caiu abaixo do limite crítico. Desligue o motor o quanto antes para evitar dano às bronzinas.
+causas_provaveis:
+  - Nível de óleo baixo
+  - Óleo com viscosidade errada ou diluído com combustível
+  - Filtro de óleo entupido
+  - Pescador da bomba de óleo obstruído
+  - Desgaste de bronzinas ou da bomba de óleo
+  - Sensor de pressão ou chicote com defeito
+verificacoes:
+  - Desligar o motor e conferir o nível na vareta
+  - Verificar se o óleo tem cheiro de diesel ou aspecto leitoso
+  - Medir a pressão com manômetro mecânico para descartar falha do sensor
+  - Trocar óleo e filtro se estiverem fora do prazo
+severidade: critica
+fabricantes: [generico]
+fontes: [experiencia-campo]

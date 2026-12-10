@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Código de falha AgroDTC",
+  "description": "Um código de falha (SPN + FMI) com descrição, causas prováveis e verificações.",
+  "type": "object",
+  "required": [
+    "spn",
+    "fmi",
+    "sistema",
+    "componente",
+    "descricao",
+    "causas_provaveis",
+    "verificacoes",
+    "severidade",
+    "fabricantes",
+    "fontes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "spn": {
+      "description": "Suspect Parameter Number (0 a 524287).",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 524287
+    },
+    "fmi": {
+      "description": "Failure Mode Identifier (0 a 31). Significados em dados/fmi.yaml.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 31
+    },
+    "sistema": {
+      "type": "string",
+      "enum": [
+        "motor",
+        "arrefecimento",
+        "lubrificacao",
+        "combustivel",
+        "admissao",
+        "escape",
+        "pos-tratamento",
+        "eletrico",
+        "transmissao",
+        "hidraulico",
+        "tdp",
+        "cabine",
+        "outro"
+      ]
+    },
+    "componente": {
+      "type": "string",
+      "minLength": 3
+    },
+    "descricao": {
+      "type": "string",
+      "minLength": 10
+    },
+    "causas_provaveis": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 3 }
+    },
+    "verificacoes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 3 }
+    },
+    "severidade": {
+      "type": "string",
+      "enum": ["baixa", "media", "alta", "critica"]
+    },
+    "fabricantes": {
+      "description": "Use 'generico' para códigos do padrão J1939 que valem para qualquer marca.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+    },
+    "fontes": {
+      "description": "De onde veio a informação, por exemplo 'experiencia-campo' ou um link público.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 3 }
+    },
+    "observacoes": {
+      "type": "string"
+    }
+  }
+}

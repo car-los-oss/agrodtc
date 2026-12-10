@@ -1,0 +1,24 @@
+# Significado de cada FMI (Failure Mode Identifier) do J1939, em palavras próprias.
+0: Valor real acima do normal (nível mais severo)
+1: Valor real abaixo do normal (nível mais severo)
+2: Sinal errático, intermitente ou incorreto
+3: Tensão acima do normal ou curto com o positivo
+4: Tensão abaixo do normal ou curto com o negativo
+5: Corrente abaixo do normal ou circuito aberto
+6: Corrente acima do normal ou circuito aterrado
+7: Sistema mecânico não responde ou está fora de ajuste
+8: Frequência, largura de pulso ou período anormal
+9: Taxa de atualização anormal
+10: Taxa de variação anormal
+11: Causa raiz não identificada
+12: Dispositivo ou componente com defeito
+13: Fora de calibração
+14: Instruções especiais do fabricante
+15: Valor real acima do normal (nível menos severo)
+16: Valor real acima do normal (nível moderado)
+17: Valor real abaixo do normal (nível menos severo)
+18: Valor real abaixo do normal (nível moderado)
+19: Erro nos dados recebidos pela rede
+20: Valor com desvio para cima
+21: Valor com desvio para baixo
+31: Condição presente ou valor não disponível
